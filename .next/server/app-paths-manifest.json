@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/exam/page": "app/exam/page.js",
+  "/api/wrong-book/route": "app/api/wrong-book/route.js",
+  "/admin/page": "app/admin/page.js",
+  "/api/admin/settings/route": "app/api/admin/settings/route.js",
+  "/api/users/route": "app/api/users/route.js",
+  "/wrong-book/page": "app/wrong-book/page.js"
+}
